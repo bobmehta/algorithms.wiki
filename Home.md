@@ -69,7 +69,7 @@ MERGE SORT   A[1....n]
         A[[n/2]+1 ..... n]
      3) Merge two sorted lists
 
-
+https://en.wikipedia.org/wiki/Merge_sort#/media/File:Merge_sort_algorithm_diagram.svg
 
 30 22
 18 20
