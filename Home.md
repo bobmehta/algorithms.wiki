@@ -16,8 +16,9 @@ Logarithm
      Common (log 10) mainly used in science and engineering
      Natural (log 2.718) widespread used in mathematics and physics
      Binary (log 2) commonly used in computer science 
-     
- <table class="wikitable" style="text-align:center; margin:1em auto 1em auto;">
+
+
+<table class="wikitable" style="text-align:center; margin:1em auto 1em auto;">
 
 <tbody><tr>
 <th scope="col">Base <span class="texhtml mvar" style="font-style:italic;">b</span>
