@@ -78,9 +78,13 @@ log 2 (8) = 3
 log (8) = 3
 
 2^3 = 8
-{\displaystyle b^{y}=x}
-{\displaystyle b={\sqrt[{y}]{x}}}
-{\displaystyle y=\log _{b}x}
+b^y=x
+y= 3 sqrt(8)
+
+y= logb (x)
+
+3 = log2 (8)
+ 
 
 ---------------------------------------
 Asymptotic Analysis 
