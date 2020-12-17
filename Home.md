@@ -11,6 +11,71 @@ Pre-requisite
    Probability (Math)
    Arithmetic series (Math) 
 
+Logarithm  
+
+     Common (log 10) mainly used in science and engineering
+     Natural (log 2.718) widespread used in mathematics and physics
+     Binary (log 2) commonly used in computer science 
+     
+
+<table class="wikitable" style="text-align:center; margin:1em auto 1em auto;">
+
+<tbody><tr>
+<th scope="col">Base <span class="texhtml mvar" style="font-style:italic;">b</span>
+</th>
+<th scope="col">Name for log<sub><i>b</i></sub> <i>x</i>
+</th>
+<th scope="col">ISO notation
+</th>
+<th scope="col">Other notations
+</th>
+<th scope="col">Used in
+</th></tr>
+<tr>
+<th scope="row">2
+</th>
+<td><a href="/wiki/Binary_logarithm" title="Binary logarithm">binary logarithm</a>
+</td>
+<td><span class="texhtml">lb <i>x</i></span><sup id="cite_ref-gullberg_17-0" class="reference"><a href="#cite_note-gullberg-17">[16]</a></sup>
+</td>
+<td><span class="texhtml">ld <i>x</i></span>, <span class="texhtml">log <i>x</i></span>, <span class="texhtml">lg <i>x</i></span>,<sup id="cite_ref-18" class="reference"><a href="#cite_note-18">[17]</a></sup> <span class="texhtml">log<sub>2</sub> <i>x</i></span>
+</td>
+<td><a href="/wiki/Computer_science" title="Computer science">computer science</a>, <a href="/wiki/Information_theory" title="Information theory">information theory</a>, <a href="/wiki/Bioinformatics" title="Bioinformatics">bioinformatics</a>, <a href="/wiki/Music_theory" title="Music theory">music theory</a>, <a href="/wiki/Photography" title="Photography">photography</a>
+</td></tr>
+<tr>
+<th scope="row"><span class="texhtml mvar" style="font-style:italic;">e</span>
+</th>
+<td><a href="/wiki/Natural_logarithm" title="Natural logarithm">natural logarithm</a>
+</td>
+<td><span class="texhtml">ln <i>x</i></span><sup id="cite_ref-adaa_22-0" class="reference"><a href="#cite_note-adaa-22">[nb 2]</a></sup>
+</td>
+<td><span class="texhtml">log <span class="texhtml mvar" style="font-style:italic;">x</span></span><br>(in mathematics <sup id="cite_ref-:0_1-3" class="reference"><a href="#cite_note-:0-1">[1]</a></sup><sup id="cite_ref-23" class="reference"><a href="#cite_note-23">[21]</a></sup> and many <a href="/wiki/Programming_language" title="Programming language">programming languages</a><sup id="cite_ref-24" class="reference"><a href="#cite_note-24">[nb 3]</a></sup>), <span class="texhtml">log<sub><i>e</i></sub> <i>x</i></span>
+</td>
+<td>mathematics, physics, chemistry,<br><a href="/wiki/Statistics" title="Statistics">statistics</a>, <a href="/wiki/Economics" title="Economics">economics</a>, information theory, and engineering
+</td></tr>
+<tr>
+<th scope="row">10
+</th>
+<td><a href="/wiki/Common_logarithm" title="Common logarithm">common logarithm</a>
+</td>
+<td><span class="texhtml">lg <i>x</i></span>
+</td>
+<td><span class="texhtml">log <i>x</i></span>, <span class="texhtml">log<sub>10</sub> <i>x</i></span><br>(in engineering, biology, astronomy)
+</td>
+<td>various <a href="/wiki/Engineering" title="Engineering">engineering</a> fields (see <a href="/wiki/Decibel" title="Decibel">decibel</a> and see below), <br>logarithm <a href="/wiki/Mathematical_table" title="Mathematical table">tables</a>, handheld <a href="/wiki/Scientific_calculator" title="Scientific calculator">calculators</a>, <a href="/wiki/Spectroscopy" title="Spectroscopy">spectroscopy</a>
+</td></tr>
+<tr>
+<th scope="row"><span class="texhtml mvar" style="font-style:italic;">b</span>
+</th>
+<td>logarithm to base <span class="texhtml mvar" style="font-style:italic;">b</span>
+</td>
+<td><span class="texhtml">log<sub><i>b</i></sub> <i>x</i></span>
+</td>
+<td>
+</td>
+<td>mathematics
+</td></tr></tbody></table>
+
 Running Time
 ------------------
 > Depends on Input (E.g.:- already sorted or not)
