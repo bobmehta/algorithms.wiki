@@ -43,7 +43,7 @@ Logarithm
 <td><a tag="Computer_science" title="Computer science">computer science</a>, <a tag="Information_theory" title="Information theory">information theory</a>, <a tag="Bioinformatics" title="Bioinformatics">bioinformatics</a>, <a tag="Music_theory" title="Music theory">music theory</a>, <a tag="Photography" title="Photography">photography</a>
 </td></tr>
 <tr>
-<th scope="row"><span class="texhtml mvar" style="font-style:italic;">e</span>
+<th scope="row"><span class="texhtml mvar" style="font-style:italic;">e (2.718)</span>
 </th>
 <td><a tag="Natural_logarithm" title="Natural logarithm">natural logarithm</a>
 </td>
