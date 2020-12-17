@@ -73,6 +73,26 @@ Logarithm
 <td>mathematics
 </td></tr></tbody></table>
 
+
+log 2 (8) = 3
+log (8) = 3
+
+2^3 = 8
+{\displaystyle b^{y}=x}
+{\displaystyle b={\sqrt[{y}]{x}}}
+{\displaystyle y=\log _{b}x}
+
+---------------------------------------
+Asymptotic Analysis 
+---------------------------------------
+
+Search example  
+     Linear search (Order of growth is linear)
+     or 
+     Binary Search  (order of growth is logarithmic)
+
+     
+
 Running Time
 ------------------
 > Depends on Input (E.g.:- already sorted or not)
