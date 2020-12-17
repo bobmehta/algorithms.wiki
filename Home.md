@@ -3,6 +3,7 @@ Welcome to the algorithms wiki!
 Algo is a language to your software design and system.
 
 Real Estate (location-location-location) 
+
 Software    (Performance! Performance!! Performance!!)
 
 Performance is at bottom of the heap of all requirements of the computer science but very important to achieve all other commodities (user experience, feasibility etc.) 
